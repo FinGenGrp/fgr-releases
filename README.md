@@ -1,11 +1,14 @@
 # FGR releases
 
-Ready-built downloads of the **FGR Plugin** for SimHub, with the **FGR Tower** and **FGR Center Card** overlays and
-**Michael**, the FGR strategy engineer (alpha).
+Ready-built downloads of the **FGR Plugin** for SimHub, with its overlays, dashboards and the **FGR Race Team**.
 
-FGR is a hobby project by Final Genesis Racing for iRacing streams and races: broadcast-style overlays (a timing
-tower and a center card for driver, fastest-lap and battle cards) that run in SimHub and show in OBS, plus a voice
-strategy engineer who calls pit windows, fuel and cautions.
+FGR is a free hobby project by Final Genesis Racing for iRacing streams and races:
+
+- **Overlays for your stream:** a timing tower, a center card (driver, battle, fastest lap, pit stop and caution cards),
+  your pedals and wheel, and the team radio as text.
+- **Dashboards for you:** an in-car dash for ovals (800 x 480) and FGR Overwatch, the whole race on a spare monitor.
+- **A race team that talks to you:** Paige (strategist), Wyatt (race engineer) and Gemma (spotter). Their voices are
+  computer-generated and optional.
 
 > [!WARNING]
 > **Work in progress, not a professional product.** FGR is a hobby project that is still changing. It is not made,
@@ -15,7 +18,7 @@ strategy engineer who calls pit windows, fuel and cautions.
 > and reviewed by a hobbyist, not a professional developer.
 >
 > **Use at your own risk.** By downloading or installing FGR you take full responsibility for its use. The installer
-> changes files in your SimHub folder, so keep your own backups. Don't rely on Michael's strategy calls in a race
+> changes files in your SimHub folder, so keep your own backups. Don't rely on the Race Team's calls in a race
 > that matters: listen to them, but make your own decisions. FGR is provided "as is", without warranty of any kind
 > (see `LICENSE.txt`).
 
@@ -23,6 +26,8 @@ strategy engineer who calls pit windows, fuel and cautions.
 
 1. Download `FGR-<version>.zip` from the newest release under [Releases](../../releases).
 2. Unzip it anywhere and run **Install FGR.bat**.
+
+If an install fails, its log has your Windows user name in it. Take that out before you post the log in public.
 
 ## Update
 
